@@ -1,0 +1,5 @@
+{
+  "name": "Secret Credential Vault",
+  "description": "A web application that appears as a social media login page but secretly functions as a secure vault to store and manage credentials locally.",
+  "requestFramePermissions": []
+}
